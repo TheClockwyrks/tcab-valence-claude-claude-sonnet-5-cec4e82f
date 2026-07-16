@@ -1,0 +1,71 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 70,
+    "height": 70
+  },
+  "durationMs": 320,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "ring",
+      "shape": "disc",
+      "position": [
+        35.0,
+        35.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 16.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 14,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 240.0,
+      "lifetimeSpread": 20.0,
+      "speed": 26.0,
+      "speedSpread": 10.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 360.0,
+      "forces": {},
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 1.1,
+          "to": 0.4
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 0.9,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#ffb4ff",
+            "at": 0.0
+          },
+          {
+            "color": "#e267c8",
+            "at": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "forces": {
+    "drag": 1.8
+  },
+  "subEmitters": []
+}
